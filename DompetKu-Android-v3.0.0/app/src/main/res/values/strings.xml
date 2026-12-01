@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DompetKu</string>
+    <string name="notif_channel_name">Pengingat &amp; Anggaran DompetKu</string>
+    <string name="notif_channel_desc">Notifikasi pengingat transaksi harian dan peringatan anggaran</string>
+    <string name="exit_press_again">Tekan kembali sekali lagi untuk keluar</string>
+
+    <!-- Navigation & Timeframes -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transactions">Transaksi</string>
+    <string name="nav_charts">Grafik</string>
+    <string name="nav_pockets">Kantong</string>
+    <string name="nav_settings">Atur</string>
+    <string name="tf_daily">Harian</string>
+    <string name="tf_weekly">Mingguan</string>
+    <string name="tf_monthly">Bulanan</string>
+    <string name="tf_three_months">3 Bulan</string>
+    <string name="tf_yearly">Tahunan</string>
+    <string name="tf_custom">Custom</string>
+    <string name="btn_today">Kembali ke Hari Ini</string>
+
+    <!-- Balance Visibility [1] -->
+    <string name="balance_show_cd">Tampilkan total saldo aktif</string>
+    <string name="balance_hide_cd">Sembunyikan total saldo aktif</string>
+    <string name="balance_masked">Rp ••••••</string>
+
+    <!-- 6-Digit PIN [2] -->
+    <string name="pin_title_unlock">DompetKu Terkunci</string>
+    <string name="pin_sub_unlock">Masukkan 6 digit PIN Anda</string>
+    <string name="pin_title_legacy">Perbarui PIN ke 6 Digit</string>
+    <string name="pin_sub_legacy">Verifikasi PIN lama Anda sekali, lalu buat PIN 6 digit baru</string>
+    <string name="pin_title_create">Buat PIN 6 Digit Baru</string>
+    <string name="pin_title_confirm">Konfirmasi PIN 6 Digit</string>
+    <string name="pin_mismatch">PIN konfirmasi tidak cocok. Coba lagi.</string>
+    <string name="pin_saved">PIN 6 digit berhasil disimpan &amp; dilindungi Keystore</string>
+    <string name="pin_disabled">Kunci PIN dinonaktifkan</string>
+    <string name="pin_wrong_attempts">PIN salah. Sisa %1$d percobaan sebelum dikunci sementara.</string>
+    <string name="pin_locked_out">Terlalu banyak percobaan gagal. Coba lagi dalam %1$d detik.</string>
+    <string name="pin_forgot_title">Verifikasi Kunci Layar Perangkat</string>
+    <string name="pin_forgot_desc">Gunakan sidik jari/PIN layar HP untuk mereset PIN DompetKu tanpa menghapus data</string>
+    <string name="pin_forgot_no_lock">HP tidak memiliki kunci layar aktif. Reset PIN akan memerlukan konfirmasi hapus data lokal.</string>
+
+    <!-- Transaction Types -->
+    <string name="tx_type_expense">Pengeluaran</string>
+    <string name="tx_type_income">Pemasukan</string>
+    <string name="tx_type_transfer">Transfer</string>
+    <string name="tx_type_adjustment">Koreksi Saldo</string>
+    <string name="tx_type_investment">Investasi</string>
+
+    <!-- Add Transaction Form -->
+    <string name="form_title_add">Catat Transaksi</string>
+    <string name="form_title_edit">Edit Transaksi</string>
+    <string name="btn_save_tx">Simpan Transaksi</string>
+    <string name="err_amount_required">Masukkan nominal lebih dari Rp 0</string>
+    <string name="err_adjustment_zero">Nominal koreksi saldo tidak boleh Rp 0</string>
+    <string name="err_category_required">Pilih kategori terlebih dahulu</string>
+    <string name="err_same_pocket">Kantong asal dan tujuan harus berbeda</string>
+    <string name="toast_tx_saved">Transaksi berhasil disimpan</string>
+    <string name="toast_tx_deleted">Transaksi dihapus</string>
+    <string name="placeholder_no_subcategory">Tanpa Sub-kategori</string>
+
+    <!-- Reminders [7] -->
+    <string name="reminder_notif_title">Pengingat DompetKu</string>
+    <string name="reminder_default_body">Jangan lupa catat transaksi hari ini agar laporan keuangan tetap akurat!</string>
+    <string name="reminder_action_quick_add">Catat Sekarang</string>
+    <string name="reminder_scheduled">Pengingat berhasil dijadwalkan</string>
+    <string name="reminder_cancelled">Pengingat dibatalkan</string>
+    <string name="reminder_perm_rationale">Izinkan notifikasi agar DompetKu dapat mengingatkan jadwal pencatatan transaksi Anda.</string>
+
+    <!-- Export / PDF / Excel [14] -->
+    <string name="export_xlsx_success">Excel .xlsx tersimpan di Download/DompetKu/%1$s</string>
+    <string name="export_pdf_success">Laporan PDF tersimpan di Download/DompetKu/%1$s</string>
+    <string name="export_failed">Gagal mengekspor laporan: %1$s</string>
+    <string name="share_report_title">Buka atau Bagikan Laporan DompetKu</string>
+    <string name="pdf_report_title">Laporan Keuangan DompetKu</string>
+    <string name="pdf_summary_title">Ringkasan Periode</string>
+    <string name="pdf_table_title">Rincian Transaksi</string>
+    <string name="pdf_page_footer">Halaman %1$d dari %2$d</string>
+
+    <!-- Backup & Google Drive [13] -->
+    <string name="backup_local_success">Backup lokal berhasil disimpan</string>
+    <string name="restore_local_success">Data berhasil dipulihkan (%1$d transaksi)</string>
+    <string name="restore_failed">Gagal memulihkan data: %1$s</string>
+    <string name="drive_backup_success">Backup ke Google Drive berhasil</string>
+    <string name="drive_restore_success">Data berhasil dipulihkan dari Google Drive</string>
+    <string name="drive_offline">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="drive_cancelled">Login Google Drive dibatalkan oleh pengguna.</string>
+    <string name="drive_auth_failed">Autentikasi Google Drive gagal. Cek Diagnostik OAuth &amp; SHA-1.</string>
+    <string name="drive_api_disabled">Google Drive API belum diaktifkan di project Google Cloud Console Anda.</string>
+    <string name="drive_token_expired">Sesi Google Drive berakhir atau dicabut. Meminta izin ulang…</string>
+    <string name="drive_quota_exceeded">Penyimpanan Google Drive penuh atau batas kuota tercapai.</string>
+    <string name="drive_file_too_large">Ukuran file backup terlalu besar (maksimal 15 MB).</string>
+    <string name="drive_no_backup_found">Belum ada file backup DompetKu di Google Drive Anda.</string>
+    <string name="backup_corrupt">File backup rusak atau checksum tidak cocok. Data lama tetap aman.</string>
+    <string name="backup_newer_schema">File backup dibuat oleh versi aplikasi lebih baru (skema v%1$d). Perbarui DompetKu terlebih dahulu.</string>
+    <string name="diag_copied">Info diagnostik disalin ke clipboard</string>
+</resources>
