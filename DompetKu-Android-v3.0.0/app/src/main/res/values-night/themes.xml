@@ -1,7 +1,0 @@
-<resources>
-    <style name="Theme.DompetKu" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="android:statusBarColor">#0F1512</item>
-        <item name="android:navigationBarColor">#0F1512</item>
-        <item name="android:windowLightStatusBar">false</item>
-    </style>
-</resources>
