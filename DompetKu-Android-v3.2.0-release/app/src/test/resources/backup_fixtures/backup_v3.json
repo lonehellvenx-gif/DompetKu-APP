@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "appVersion": "3.0.0",
+  "exportedAtEpochMs": 1796100000000,
+  "payload": {
+    "schemaVersion": 3,
+    "pockets": [
+      {
+        "id": "p_cash",
+        "name": "Tunai",
+        "icon": "💵",
+        "color": "#0B6E4F",
+        "initialBalance": -150000,
+        "sortOrder": 0,
+        "archived": false,
+        "shared": false
+      },
+      {
+        "id": "p_bni",
+        "name": "Bank BNI",
+        "icon": "🏛️",
+        "color": "#EA580C",
+        "initialBalance": 2500000,
+        "sortOrder": 1,
+        "archived": false,
+        "shared": false
+      }
+    ],
+    "categories": [
+      {
+        "id": "c_food",
+        "name": "Makanan",
+        "type": "expense",
+        "icon": "🍜",
+        "color": "#E11D48",
+        "sortOrder": 0,
+        "archived": false,
+        "subcategories": [
+          {
+            "id": "sub_0",
+            "name": "Makan Siang",
+            "archived": false
+          }
+        ]
+      }
+    ],
+    "transactions": [
+      {
+        "id": "tx_v3_1",
+        "date": "2026-11-28",
+        "time": "12:15",
+        "timestampEpochMs": 1795842900000,
+        "type": "expense",
+        "amount": 45000,
+        "pocketId": "p_bni",
+        "categoryId": "c_food",
+        "subcat": "Makan Siang",
+        "note": "Soto",
+        "tags": []
+      },
+      {
+        "id": "tx_v3_2",
+        "date": "2026-11-29",
+        "time": "18:00",
+        "timestampEpochMs": 1795950000000,
+        "type": "adjustment",
+        "amount": -100000,
+        "pocketId": "p_cash",
+        "categoryId": null,
+        "subcat": "Tunai",
+        "note": "Koreksi saldo",
+        "tags": [
+          "#koreksi-saldo"
+        ]
+      }
+    ],
+    "budgets": {
+      "monthlyCustomized": true,
+      "monthlyLines": [],
+      "byTimeframe": {
+        "daily": {
+          "overall": 200000,
+          "byCategory": {}
+        },
+        "monthly": {
+          "overall": 6000000,
+          "byCategory": {
+            "c_food": 1200000
+          }
+        }
+      }
+    },
+    "settings": {
+      "dark": true,
+      "currency": "IDR"
+    }
+  }
+}
